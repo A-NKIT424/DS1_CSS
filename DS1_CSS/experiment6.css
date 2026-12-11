@@ -1,0 +1,82 @@
+body {
+      margin: 0;
+      padding: 14px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f8fc;
+      color: #111;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 12px 0;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      padding: 14px 0;
+    }
+
+    .card {
+      width: 360px;
+      max-width: 100%;
+      background: #fff;
+      border: 1px solid #e3e5ea;
+      border-radius: 6px;
+      padding: 10px;
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      height: 172px;
+      object-fit: cover;
+      background: #eee;
+      border: 1px solid #ddd;
+    }
+
+    .card h2 {
+      margin: 10px 0 4px;
+      font-size: 16px;
+    }
+
+    .desc {
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      color: #444;
+    }
+
+    .price { margin-bottom: 10px; }
+    .price .now {
+      color: #0a7a3d;
+      font-weight: bold;
+      font-size: 15px;
+      margin-right: 8px;
+    }
+    .price .old {
+      color: #999;
+      text-decoration: line-through;
+      font-size: 14px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      border: 0;
+      border-radius: 4px;
+      background: #0066cc;
+      color: #fff;
+      font-size: 14px;
+      
+    }
+    .btn:hover { background: #0055aa; }
+    .btn:focus-visible { outline: 3px solid #99c7ff; outline-offset: 2px; }
+  

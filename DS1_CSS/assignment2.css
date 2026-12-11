@@ -1,0 +1,6 @@
+box{ 
+    float:left;
+width:150px; 
+height:200px;
+ margin:10px; border:2px solid black;
+}
